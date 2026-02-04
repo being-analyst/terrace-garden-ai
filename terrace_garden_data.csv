@@ -1,0 +1,501 @@
+Plant_ID,Plant_Name,Category,Soil_Type,Min_Sunlight_Hours,Watering_Frequency_Days,Growth_Cycle_Days,Ideal_Temp_Min_C,Ideal_Temp_Max_C,Common_Pest_Issue,Difficulty_Level,Est_Yield_Kg,Season_Best_For,AI_Confidence_Score
+PID-1000,Beans,Vegetable,Cocopeat Mix,8,1,50,18,30,Spider Mites,Medium,4.94,Winter,92.2
+PID-1001,Rose,Flower,Cocopeat Mix,6,4,57,18,30,Aphids,Medium,4.19,Monsoon,97.9
+PID-1002,Chilli,Vegetable,Potting Mix,7,1,108,16,32,Whiteflies,Easy,4.21,Monsoon,91.7
+PID-1003,Mint,Herb,Red Soil,5,1,66,20,39,Caterpillars,Hard,3.6,All Year,85.2
+PID-1004,Cucumber,Vegetable,Sandy Loam,4,1,64,18,33,Spider Mites,Medium,2.63,Summer,95.9
+PID-1005,Lemon,Fruit,Red Soil,8,4,98,15,34,None,Medium,3.31,Winter,88.0
+PID-1006,Lettuce,Fruit,Red Soil,8,3,101,16,32,Caterpillars,Hard,3.61,Winter,89.7
+PID-1007,Aloe Vera,Herb,Cocopeat Mix,5,1,67,17,39,Mealybugs,Medium,0.75,All Year,99.4
+PID-1008,Coriander,Herb,Potting Mix,3,1,32,18,33,Whiteflies,Hard,3.23,All Year,97.5
+PID-1009,Capsicum,Vegetable,Sandy Loam,5,3,77,15,36,Whiteflies,Medium,2.86,All Year,98.0
+PID-1010,Tomato,Vegetable,Potting Mix,6,1,83,16,40,Spider Mites,Easy,4.45,Winter,91.2
+PID-1011,Spinach,Fruit,Red Soil,7,4,87,17,36,Aphids,Hard,0.64,Monsoon,95.3
+PID-1012,Lettuce,Fruit,Cocopeat Mix,6,3,114,18,37,Spider Mites,Hard,4.42,Monsoon,87.3
+PID-1013,Capsicum,Vegetable,Sandy Loam,7,1,76,17,34,Whiteflies,Easy,4.66,All Year,90.8
+PID-1014,Spinach,Fruit,Potting Mix,8,2,66,20,35,Caterpillars,Medium,3.3,Winter,92.4
+PID-1015,Mint,Herb,Potting Mix,5,4,66,16,30,Aphids,Easy,2.31,Monsoon,97.8
+PID-1016,Curry Leaf,Herb,Red Soil,2,4,83,17,38,Whiteflies,Easy,2.54,Monsoon,95.7
+PID-1017,Lemon,Fruit,Sandy Loam,7,1,107,18,38,Mealybugs,Medium,4.27,Summer,88.6
+PID-1018,Lemon,Fruit,Red Soil,9,3,59,15,39,Caterpillars,Hard,4.45,Winter,93.5
+PID-1019,Eggplant,Vegetable,Sandy Loam,5,3,43,18,35,Aphids,Easy,2.93,All Year,93.9
+PID-1020,Spinach,Fruit,Cocopeat Mix,8,2,78,16,30,Whiteflies,Medium,4.65,Winter,92.2
+PID-1021,Capsicum,Vegetable,Cocopeat Mix,7,1,66,16,39,Caterpillars,Hard,1.43,All Year,93.6
+PID-1022,Marigold,Flower,Potting Mix,5,1,34,17,32,Caterpillars,Easy,3.08,Summer,90.1
+PID-1023,Spinach,Fruit,Potting Mix,7,1,85,17,33,Aphids,Hard,4.58,Winter,99.0
+PID-1024,Capsicum,Vegetable,Cocopeat Mix,4,1,69,18,32,Mealybugs,Medium,1.18,Summer,85.3
+PID-1025,Aloe Vera,Herb,Cocopeat Mix,2,3,95,20,39,None,Easy,4.25,Summer,90.1
+PID-1026,Spinach,Fruit,Cocopeat Mix,8,1,101,19,37,Caterpillars,Medium,0.79,Summer,96.3
+PID-1027,Radish,Vegetable,Potting Mix,8,3,103,19,30,None,Hard,3.17,Winter,86.9
+PID-1028,Lemon,Fruit,Cocopeat Mix,7,4,103,17,38,Whiteflies,Hard,4.47,All Year,92.9
+PID-1029,Aloe Vera,Herb,Sandy Loam,5,2,84,20,36,None,Hard,0.81,All Year,95.7
+PID-1030,Capsicum,Vegetable,Red Soil,4,4,35,17,36,Spider Mites,Easy,3.65,Winter,93.8
+PID-1031,Basil,Herb,Red Soil,2,1,60,15,31,Caterpillars,Easy,2.65,Winter,96.6
+PID-1032,Basil,Herb,Cocopeat Mix,5,2,92,19,30,Mealybugs,Hard,4.96,Monsoon,91.8
+PID-1033,Lemon,Fruit,Cocopeat Mix,8,1,99,19,30,Caterpillars,Hard,3.51,Monsoon,93.7
+PID-1034,Rose,Flower,Cocopeat Mix,5,1,96,16,30,None,Easy,3.63,Winter,95.7
+PID-1035,Lemon,Fruit,Sandy Loam,7,2,67,18,37,Whiteflies,Medium,4.15,Winter,92.7
+PID-1036,Beans,Vegetable,Sandy Loam,5,2,120,17,34,None,Hard,1.77,Monsoon,87.9
+PID-1037,Mint,Herb,Potting Mix,3,1,97,19,37,Aphids,Medium,3.26,Summer,90.5
+PID-1038,Lettuce,Fruit,Red Soil,9,4,33,18,38,Spider Mites,Easy,4.41,All Year,97.5
+PID-1039,Hibiscus,Flower,Sandy Loam,6,4,33,19,33,None,Easy,2.48,Winter,95.2
+PID-1040,Eggplant,Vegetable,Cocopeat Mix,5,2,58,17,39,Mealybugs,Hard,1.32,Winter,97.5
+PID-1041,Beans,Vegetable,Red Soil,6,3,68,18,31,Whiteflies,Hard,2.7,Winter,95.5
+PID-1042,Spinach,Fruit,Sandy Loam,9,2,97,18,36,Whiteflies,Medium,1.31,Summer,94.9
+PID-1043,Mint,Herb,Cocopeat Mix,4,1,90,18,40,Aphids,Hard,2.58,Winter,92.7
+PID-1044,Chilli,Vegetable,Cocopeat Mix,5,1,117,15,38,Aphids,Easy,0.53,Summer,90.0
+PID-1045,Strawberry,Fruit,Cocopeat Mix,7,4,120,20,40,Spider Mites,Easy,3.64,All Year,96.6
+PID-1046,Spinach,Fruit,Red Soil,7,1,69,20,33,Aphids,Hard,3.08,Winter,92.2
+PID-1047,Capsicum,Vegetable,Red Soil,8,2,75,16,30,Mealybugs,Hard,1.92,All Year,99.2
+PID-1048,Cucumber,Vegetable,Cocopeat Mix,5,2,68,16,37,Spider Mites,Hard,2.47,All Year,97.8
+PID-1049,Chilli,Vegetable,Sandy Loam,6,3,34,18,32,None,Medium,2.07,Winter,95.2
+PID-1050,Curry Leaf,Herb,Red Soil,3,4,72,19,32,Spider Mites,Medium,0.79,Winter,91.7
+PID-1051,Cucumber,Vegetable,Red Soil,6,3,46,20,37,Whiteflies,Medium,3.17,Winter,86.4
+PID-1052,Spinach,Fruit,Sandy Loam,7,3,67,20,40,None,Medium,1.48,Winter,89.6
+PID-1053,Radish,Vegetable,Potting Mix,5,4,89,17,34,Whiteflies,Medium,2.79,Summer,90.0
+PID-1054,Curry Leaf,Herb,Sandy Loam,5,4,119,16,33,Aphids,Hard,4.78,Winter,87.1
+PID-1055,Chilli,Vegetable,Potting Mix,6,3,71,17,32,Whiteflies,Medium,0.57,Summer,85.7
+PID-1056,Tomato,Vegetable,Cocopeat Mix,7,1,58,20,33,Aphids,Medium,1.01,All Year,89.9
+PID-1057,Rose,Flower,Potting Mix,5,3,66,20,35,None,Medium,4.96,Winter,85.4
+PID-1058,Marigold,Flower,Cocopeat Mix,6,2,113,19,39,None,Medium,2.87,All Year,94.5
+PID-1059,Rose,Flower,Cocopeat Mix,5,4,69,17,32,Mealybugs,Easy,2.8,Winter,85.9
+PID-1060,Lemon,Fruit,Red Soil,7,1,82,18,30,Spider Mites,Hard,0.95,Monsoon,92.3
+PID-1061,Chilli,Vegetable,Red Soil,4,1,90,18,34,Mealybugs,Medium,4.25,Monsoon,91.4
+PID-1062,Cucumber,Vegetable,Potting Mix,8,2,110,18,39,Aphids,Medium,2.03,All Year,93.0
+PID-1063,Aloe Vera,Herb,Sandy Loam,3,2,78,16,40,Caterpillars,Easy,2.23,All Year,87.5
+PID-1064,Eggplant,Vegetable,Red Soil,4,4,51,18,34,Spider Mites,Hard,1.37,Monsoon,96.6
+PID-1065,Jasmine,Flower,Potting Mix,7,2,90,20,30,Whiteflies,Medium,0.81,Summer,92.7
+PID-1066,Strawberry,Fruit,Red Soil,6,2,79,18,37,Spider Mites,Easy,3.92,Monsoon,87.4
+PID-1067,Spinach,Fruit,Sandy Loam,9,1,112,15,31,None,Medium,3.14,All Year,93.9
+PID-1068,Basil,Herb,Potting Mix,2,1,90,15,33,Mealybugs,Easy,0.93,All Year,87.7
+PID-1069,Basil,Herb,Potting Mix,2,2,44,19,39,Mealybugs,Hard,2.17,Winter,92.2
+PID-1070,Coriander,Herb,Red Soil,3,4,50,17,30,Spider Mites,Hard,2.98,Winter,96.8
+PID-1071,Curry Leaf,Herb,Red Soil,2,2,78,16,38,Caterpillars,Easy,1.83,All Year,93.8
+PID-1072,Coriander,Herb,Sandy Loam,4,2,56,19,38,None,Easy,0.87,Summer,90.7
+PID-1073,Hibiscus,Flower,Potting Mix,5,4,76,19,37,Whiteflies,Medium,4.96,Summer,96.5
+PID-1074,Jasmine,Flower,Sandy Loam,7,3,92,15,40,None,Easy,4.16,Monsoon,88.8
+PID-1075,Mint,Herb,Potting Mix,5,3,102,15,30,Caterpillars,Easy,4.58,Winter,89.2
+PID-1076,Jasmine,Flower,Sandy Loam,6,2,103,18,30,Mealybugs,Medium,3.44,Monsoon,96.3
+PID-1077,Coriander,Herb,Potting Mix,5,4,31,20,36,Whiteflies,Medium,1.25,Winter,86.8
+PID-1078,Lemon,Fruit,Sandy Loam,6,4,37,19,30,None,Medium,0.57,All Year,87.0
+PID-1079,Jasmine,Flower,Potting Mix,6,2,38,20,30,Mealybugs,Medium,3.14,Summer,98.2
+PID-1080,Beans,Vegetable,Cocopeat Mix,5,3,120,16,40,Aphids,Medium,1.39,All Year,95.8
+PID-1081,Rose,Flower,Potting Mix,5,4,109,20,36,Mealybugs,Medium,1.26,Winter,92.8
+PID-1082,Lemon,Fruit,Sandy Loam,7,2,78,19,38,Aphids,Hard,0.55,Summer,96.8
+PID-1083,Hibiscus,Flower,Sandy Loam,5,3,37,17,36,None,Easy,1.38,Summer,88.0
+PID-1084,Radish,Vegetable,Red Soil,6,1,60,19,35,Whiteflies,Hard,2.02,Summer,97.3
+PID-1085,Rose,Flower,Potting Mix,6,4,82,17,35,Mealybugs,Medium,4.66,Winter,86.0
+PID-1086,Hibiscus,Flower,Sandy Loam,7,3,67,18,37,Caterpillars,Hard,3.58,All Year,91.8
+PID-1087,Mint,Herb,Sandy Loam,5,4,104,17,33,Whiteflies,Easy,1.14,Monsoon,93.5
+PID-1088,Rose,Flower,Red Soil,5,4,36,17,36,Caterpillars,Easy,0.83,Summer,98.7
+PID-1089,Capsicum,Vegetable,Cocopeat Mix,7,4,46,15,39,Spider Mites,Hard,1.6,All Year,93.7
+PID-1090,Jasmine,Flower,Sandy Loam,7,2,95,18,38,None,Easy,1.29,Winter,85.1
+PID-1091,Chilli,Vegetable,Cocopeat Mix,5,1,40,18,39,None,Easy,1.04,Winter,92.0
+PID-1092,Basil,Herb,Cocopeat Mix,5,1,90,20,35,Spider Mites,Easy,4.01,Monsoon,93.0
+PID-1093,Strawberry,Fruit,Cocopeat Mix,6,4,44,18,40,None,Medium,2.23,All Year,97.6
+PID-1094,Mint,Herb,Sandy Loam,2,4,102,15,38,Spider Mites,Hard,2.93,Summer,94.7
+PID-1095,Mint,Herb,Red Soil,2,1,100,15,31,Aphids,Medium,1.5,Monsoon,98.4
+PID-1096,Tomato,Vegetable,Cocopeat Mix,6,4,102,18,34,Whiteflies,Hard,0.6,Winter,91.0
+PID-1097,Spinach,Fruit,Sandy Loam,7,2,74,17,37,Mealybugs,Medium,3.38,Monsoon,89.1
+PID-1098,Eggplant,Vegetable,Sandy Loam,8,4,40,18,31,Aphids,Easy,1.66,All Year,86.9
+PID-1099,Basil,Herb,Sandy Loam,4,1,73,15,38,Whiteflies,Easy,4.63,Summer,98.6
+PID-1100,Rose,Flower,Sandy Loam,7,3,89,19,38,Spider Mites,Hard,1.4,Winter,93.2
+PID-1101,Lemon,Fruit,Cocopeat Mix,8,4,70,18,39,Caterpillars,Hard,0.66,Monsoon,91.4
+PID-1102,Strawberry,Fruit,Cocopeat Mix,8,1,53,20,40,Mealybugs,Hard,3.74,Monsoon,92.8
+PID-1103,Marigold,Flower,Red Soil,6,4,62,19,40,Whiteflies,Hard,1.24,Summer,89.3
+PID-1104,Rose,Flower,Cocopeat Mix,7,2,84,16,33,None,Easy,2.67,Summer,98.6
+PID-1105,Curry Leaf,Herb,Potting Mix,2,2,101,18,36,Mealybugs,Medium,1.33,Summer,97.8
+PID-1106,Beans,Vegetable,Sandy Loam,4,3,117,16,32,Caterpillars,Easy,3.66,All Year,98.7
+PID-1107,Capsicum,Vegetable,Sandy Loam,6,3,63,15,39,None,Hard,1.62,Winter,97.1
+PID-1108,Aloe Vera,Herb,Red Soil,5,2,79,19,30,Mealybugs,Medium,2.25,All Year,86.1
+PID-1109,Coriander,Herb,Red Soil,3,2,60,17,40,Caterpillars,Easy,4.19,Monsoon,96.0
+PID-1110,Hibiscus,Flower,Sandy Loam,6,4,106,16,39,Spider Mites,Hard,3.33,All Year,98.3
+PID-1111,Strawberry,Fruit,Sandy Loam,9,3,34,17,40,None,Easy,1.63,Winter,89.9
+PID-1112,Spinach,Fruit,Red Soil,8,1,33,16,39,Aphids,Easy,2.2,Winter,90.9
+PID-1113,Rose,Flower,Red Soil,5,4,61,15,39,Spider Mites,Easy,3.94,Summer,89.9
+PID-1114,Mint,Herb,Potting Mix,4,2,103,20,38,Caterpillars,Hard,0.98,All Year,87.3
+PID-1115,Strawberry,Fruit,Potting Mix,8,3,60,18,35,Mealybugs,Easy,0.69,All Year,94.5
+PID-1116,Lemon,Fruit,Red Soil,7,3,37,19,34,Caterpillars,Hard,3.62,All Year,89.4
+PID-1117,Capsicum,Vegetable,Cocopeat Mix,7,2,83,15,34,Aphids,Medium,3.3,Monsoon,95.6
+PID-1118,Jasmine,Flower,Potting Mix,6,1,91,15,39,Caterpillars,Hard,3.44,Winter,87.4
+PID-1119,Eggplant,Vegetable,Sandy Loam,5,1,47,20,35,Mealybugs,Hard,1.48,Summer,87.9
+PID-1120,Marigold,Flower,Sandy Loam,5,2,57,20,34,Spider Mites,Medium,1.16,Winter,98.1
+PID-1121,Jasmine,Flower,Potting Mix,6,4,108,18,40,Aphids,Easy,3.41,Summer,97.5
+PID-1122,Spinach,Fruit,Potting Mix,7,4,65,19,31,Aphids,Hard,4.67,Monsoon,88.6
+PID-1123,Lemon,Fruit,Red Soil,6,3,50,19,38,Caterpillars,Hard,3.2,Summer,93.5
+PID-1124,Hibiscus,Flower,Potting Mix,5,4,38,19,33,Spider Mites,Easy,4.05,Summer,90.5
+PID-1125,Aloe Vera,Herb,Sandy Loam,2,1,84,15,37,Spider Mites,Medium,4.94,Winter,90.2
+PID-1126,Tomato,Vegetable,Sandy Loam,7,4,91,17,34,Whiteflies,Medium,3.41,Summer,87.4
+PID-1127,Rose,Flower,Potting Mix,6,3,94,19,35,Mealybugs,Medium,3.39,Summer,95.3
+PID-1128,Beans,Vegetable,Red Soil,4,3,101,20,38,None,Hard,1.96,Summer,91.9
+PID-1129,Hibiscus,Flower,Cocopeat Mix,5,4,102,17,30,None,Medium,0.59,All Year,92.6
+PID-1130,Mint,Herb,Cocopeat Mix,3,3,70,17,34,Aphids,Medium,2.65,Summer,99.8
+PID-1131,Cucumber,Vegetable,Red Soil,6,2,74,15,38,Spider Mites,Hard,4.01,Winter,90.0
+PID-1132,Tomato,Vegetable,Cocopeat Mix,5,1,100,19,36,Spider Mites,Easy,1.36,Summer,98.0
+PID-1133,Chilli,Vegetable,Cocopeat Mix,7,4,91,16,33,Whiteflies,Hard,1.9,All Year,93.3
+PID-1134,Cucumber,Vegetable,Potting Mix,4,2,85,15,37,Whiteflies,Medium,1.31,Summer,91.8
+PID-1135,Hibiscus,Flower,Red Soil,5,2,58,17,31,Whiteflies,Easy,3.49,Monsoon,93.0
+PID-1136,Coriander,Herb,Cocopeat Mix,4,2,86,19,31,None,Easy,2.65,All Year,95.4
+PID-1137,Jasmine,Flower,Potting Mix,7,3,68,19,34,Whiteflies,Easy,1.18,All Year,89.3
+PID-1138,Aloe Vera,Herb,Potting Mix,3,2,60,16,33,Aphids,Medium,2.27,All Year,98.1
+PID-1139,Chilli,Vegetable,Potting Mix,7,2,117,19,37,Aphids,Easy,0.61,Winter,86.2
+PID-1140,Coriander,Herb,Sandy Loam,3,2,120,16,35,Spider Mites,Hard,2.86,Monsoon,97.1
+PID-1141,Marigold,Flower,Potting Mix,5,4,67,17,33,Mealybugs,Hard,2.73,Monsoon,90.0
+PID-1142,Tomato,Vegetable,Potting Mix,6,3,33,20,39,Spider Mites,Hard,3.14,Winter,94.4
+PID-1143,Strawberry,Fruit,Sandy Loam,7,3,120,16,32,Spider Mites,Medium,0.75,Summer,98.9
+PID-1144,Basil,Herb,Red Soil,2,1,109,18,37,Whiteflies,Easy,4.6,Summer,99.4
+PID-1145,Eggplant,Vegetable,Cocopeat Mix,6,1,76,15,35,Mealybugs,Medium,3.01,Monsoon,88.5
+PID-1146,Chilli,Vegetable,Cocopeat Mix,7,4,57,15,32,Spider Mites,Hard,3.7,All Year,92.0
+PID-1147,Hibiscus,Flower,Cocopeat Mix,6,2,110,19,39,Spider Mites,Medium,0.85,Summer,87.4
+PID-1148,Mint,Herb,Cocopeat Mix,2,2,35,17,33,Spider Mites,Easy,1.59,All Year,91.4
+PID-1149,Capsicum,Vegetable,Red Soil,8,1,88,20,32,Spider Mites,Hard,2.45,All Year,99.1
+PID-1150,Capsicum,Vegetable,Sandy Loam,4,3,34,20,39,Spider Mites,Hard,2.37,Summer,99.1
+PID-1151,Strawberry,Fruit,Sandy Loam,9,1,106,20,38,Caterpillars,Easy,3.65,Monsoon,90.8
+PID-1152,Mint,Herb,Red Soil,5,3,94,17,34,Spider Mites,Medium,2.88,Winter,91.8
+PID-1153,Marigold,Flower,Potting Mix,7,1,36,16,31,Spider Mites,Easy,2.19,Monsoon,95.9
+PID-1154,Eggplant,Vegetable,Potting Mix,7,4,114,17,38,None,Hard,4.65,Summer,97.5
+PID-1155,Coriander,Herb,Sandy Loam,4,4,90,19,39,Spider Mites,Easy,4.52,All Year,98.9
+PID-1156,Radish,Vegetable,Red Soil,6,3,101,20,39,Mealybugs,Easy,1.05,Winter,98.3
+PID-1157,Coriander,Herb,Red Soil,4,1,120,18,40,None,Hard,2.48,All Year,85.7
+PID-1158,Jasmine,Flower,Cocopeat Mix,7,2,116,18,30,Caterpillars,Easy,1.22,Monsoon,95.1
+PID-1159,Strawberry,Fruit,Sandy Loam,6,4,51,18,34,Whiteflies,Hard,2.68,Monsoon,96.6
+PID-1160,Capsicum,Vegetable,Red Soil,6,2,35,19,31,None,Easy,1.91,Winter,95.0
+PID-1161,Mint,Herb,Sandy Loam,3,3,47,18,31,Aphids,Hard,4.85,All Year,93.6
+PID-1162,Strawberry,Fruit,Potting Mix,7,4,50,20,33,Aphids,Medium,4.37,All Year,91.1
+PID-1163,Lemon,Fruit,Red Soil,7,3,47,20,37,None,Easy,4.64,All Year,94.8
+PID-1164,Capsicum,Vegetable,Cocopeat Mix,5,3,49,20,34,Mealybugs,Hard,4.56,Winter,95.9
+PID-1165,Basil,Herb,Red Soil,3,3,56,15,35,Spider Mites,Medium,2.1,Winter,98.8
+PID-1166,Curry Leaf,Herb,Potting Mix,5,4,120,19,33,Mealybugs,Hard,1.79,Monsoon,85.9
+PID-1167,Coriander,Herb,Potting Mix,5,2,119,16,36,Mealybugs,Medium,0.95,Summer,98.8
+PID-1168,Chilli,Vegetable,Red Soil,5,1,49,20,38,Caterpillars,Medium,0.92,Summer,86.0
+PID-1169,Aloe Vera,Herb,Sandy Loam,4,2,116,16,38,Whiteflies,Hard,4.01,Summer,88.4
+PID-1170,Mint,Herb,Potting Mix,3,1,75,19,35,Caterpillars,Hard,4.31,All Year,99.8
+PID-1171,Lemon,Fruit,Sandy Loam,7,4,40,20,30,None,Medium,4.79,All Year,87.7
+PID-1172,Curry Leaf,Herb,Red Soil,3,2,54,20,39,Aphids,Hard,1.7,Winter,99.3
+PID-1173,Aloe Vera,Herb,Cocopeat Mix,2,3,92,17,39,Caterpillars,Hard,4.3,Winter,88.9
+PID-1174,Rose,Flower,Sandy Loam,6,1,33,15,40,Caterpillars,Hard,1.93,Summer,85.9
+PID-1175,Capsicum,Vegetable,Potting Mix,5,1,78,18,37,Mealybugs,Hard,1.5,Winter,93.4
+PID-1176,Radish,Vegetable,Cocopeat Mix,7,2,65,19,37,Mealybugs,Medium,4.31,Winter,89.2
+PID-1177,Cucumber,Vegetable,Potting Mix,4,2,80,18,31,Caterpillars,Easy,1.39,All Year,94.8
+PID-1178,Curry Leaf,Herb,Red Soil,2,1,46,19,38,Spider Mites,Hard,2.96,All Year,91.6
+PID-1179,Strawberry,Fruit,Potting Mix,9,3,50,20,35,Caterpillars,Easy,4.49,All Year,91.7
+PID-1180,Eggplant,Vegetable,Red Soil,7,3,45,19,32,Aphids,Hard,4.74,Monsoon,97.4
+PID-1181,Mint,Herb,Cocopeat Mix,4,3,39,17,40,Aphids,Easy,3.25,All Year,86.0
+PID-1182,Radish,Vegetable,Red Soil,5,3,106,15,39,Caterpillars,Medium,4.9,Summer,99.1
+PID-1183,Lettuce,Fruit,Sandy Loam,7,1,100,19,37,Whiteflies,Medium,4.4,Summer,97.4
+PID-1184,Lemon,Fruit,Potting Mix,9,1,92,20,37,Mealybugs,Medium,1.31,All Year,91.5
+PID-1185,Lemon,Fruit,Sandy Loam,7,4,34,19,33,Aphids,Hard,4.68,Summer,86.5
+PID-1186,Mint,Herb,Sandy Loam,5,2,96,18,40,None,Hard,3.16,All Year,90.1
+PID-1187,Chilli,Vegetable,Potting Mix,5,3,98,16,31,Mealybugs,Medium,2.41,Winter,99.6
+PID-1188,Mint,Herb,Cocopeat Mix,2,4,96,15,39,Caterpillars,Easy,2.61,Summer,88.3
+PID-1189,Lettuce,Fruit,Sandy Loam,9,4,32,19,38,Aphids,Easy,4.92,All Year,85.2
+PID-1190,Strawberry,Fruit,Cocopeat Mix,8,1,57,18,40,Mealybugs,Easy,2.12,All Year,89.2
+PID-1191,Eggplant,Vegetable,Red Soil,6,3,82,16,37,Aphids,Hard,2.0,Summer,96.8
+PID-1192,Mint,Herb,Potting Mix,3,1,95,20,31,Spider Mites,Hard,1.38,Summer,90.7
+PID-1193,Radish,Vegetable,Potting Mix,6,1,53,19,38,Whiteflies,Easy,2.57,Summer,99.2
+PID-1194,Basil,Herb,Red Soil,2,1,105,16,34,None,Easy,1.26,Winter,89.9
+PID-1195,Rose,Flower,Potting Mix,6,1,67,16,32,Mealybugs,Medium,1.17,Winter,93.2
+PID-1196,Strawberry,Fruit,Sandy Loam,8,1,87,20,35,Spider Mites,Easy,4.44,All Year,90.8
+PID-1197,Radish,Vegetable,Cocopeat Mix,4,2,101,20,37,Mealybugs,Easy,3.67,Monsoon,86.0
+PID-1198,Spinach,Fruit,Sandy Loam,9,3,51,16,34,Mealybugs,Medium,3.94,All Year,86.5
+PID-1199,Hibiscus,Flower,Potting Mix,5,2,79,16,36,Mealybugs,Hard,4.43,Monsoon,91.3
+PID-1200,Tomato,Vegetable,Potting Mix,8,4,90,16,37,Caterpillars,Hard,3.02,Monsoon,96.8
+PID-1201,Cucumber,Vegetable,Red Soil,8,2,43,15,37,Spider Mites,Hard,0.95,Winter,93.4
+PID-1202,Radish,Vegetable,Potting Mix,7,4,56,19,37,None,Easy,2.1,Summer,88.0
+PID-1203,Spinach,Fruit,Sandy Loam,8,4,71,17,40,None,Easy,1.38,All Year,95.5
+PID-1204,Strawberry,Fruit,Potting Mix,8,1,87,16,33,Spider Mites,Easy,2.26,All Year,98.0
+PID-1205,Capsicum,Vegetable,Red Soil,6,1,90,20,35,Whiteflies,Hard,1.71,Winter,95.4
+PID-1206,Chilli,Vegetable,Potting Mix,4,2,93,17,36,None,Hard,1.96,Monsoon,90.0
+PID-1207,Eggplant,Vegetable,Potting Mix,4,2,63,15,39,Mealybugs,Hard,4.57,Summer,85.6
+PID-1208,Cucumber,Vegetable,Potting Mix,7,2,43,15,37,Aphids,Medium,1.81,Summer,99.5
+PID-1209,Coriander,Herb,Red Soil,4,3,120,18,30,Whiteflies,Medium,1.66,All Year,86.2
+PID-1210,Basil,Herb,Cocopeat Mix,4,1,57,20,40,Mealybugs,Medium,1.53,Summer,90.6
+PID-1211,Beans,Vegetable,Cocopeat Mix,4,3,95,16,34,Caterpillars,Easy,0.97,Summer,96.6
+PID-1212,Beans,Vegetable,Red Soil,5,2,116,16,31,Mealybugs,Easy,1.2,Summer,97.0
+PID-1213,Aloe Vera,Herb,Red Soil,3,2,60,17,37,Caterpillars,Hard,0.93,Summer,98.4
+PID-1214,Beans,Vegetable,Sandy Loam,6,3,59,17,31,Mealybugs,Hard,1.52,Summer,95.7
+PID-1215,Coriander,Herb,Potting Mix,3,4,68,16,38,Whiteflies,Easy,4.82,Summer,95.1
+PID-1216,Aloe Vera,Herb,Cocopeat Mix,5,3,59,18,30,Mealybugs,Hard,2.81,Winter,91.8
+PID-1217,Mint,Herb,Cocopeat Mix,3,3,84,16,33,Spider Mites,Hard,4.36,Summer,97.6
+PID-1218,Strawberry,Fruit,Red Soil,9,2,120,19,36,Spider Mites,Medium,4.86,All Year,86.6
+PID-1219,Spinach,Fruit,Cocopeat Mix,7,4,54,18,31,Aphids,Easy,0.91,Monsoon,86.5
+PID-1220,Basil,Herb,Potting Mix,5,4,63,15,31,Aphids,Easy,2.05,Monsoon,93.4
+PID-1221,Chilli,Vegetable,Sandy Loam,8,1,41,17,30,Aphids,Easy,1.48,Monsoon,85.5
+PID-1222,Tomato,Vegetable,Potting Mix,6,2,102,19,39,Aphids,Medium,1.73,Winter,99.2
+PID-1223,Tomato,Vegetable,Sandy Loam,6,4,103,19,36,Spider Mites,Easy,0.99,Summer,90.5
+PID-1224,Eggplant,Vegetable,Sandy Loam,6,4,30,20,37,None,Medium,4.39,Summer,88.7
+PID-1225,Mint,Herb,Potting Mix,3,2,92,19,37,None,Hard,2.61,Monsoon,86.1
+PID-1226,Beans,Vegetable,Sandy Loam,4,2,51,17,30,None,Easy,2.06,Monsoon,98.8
+PID-1227,Marigold,Flower,Red Soil,7,2,85,20,36,Mealybugs,Medium,0.54,Monsoon,99.0
+PID-1228,Jasmine,Flower,Red Soil,7,2,74,19,40,Mealybugs,Medium,2.23,Winter,92.6
+PID-1229,Rose,Flower,Cocopeat Mix,7,1,52,18,39,Whiteflies,Easy,4.04,All Year,99.6
+PID-1230,Spinach,Fruit,Potting Mix,9,2,106,17,39,Caterpillars,Medium,0.61,Summer,96.2
+PID-1231,Radish,Vegetable,Red Soil,6,2,75,16,39,Mealybugs,Easy,2.11,All Year,89.6
+PID-1232,Mint,Herb,Cocopeat Mix,2,2,113,17,38,Aphids,Easy,3.43,Monsoon,99.1
+PID-1233,Eggplant,Vegetable,Potting Mix,8,1,59,15,30,Aphids,Hard,3.24,Winter,87.6
+PID-1234,Basil,Herb,Sandy Loam,5,1,108,18,34,Caterpillars,Easy,4.18,All Year,92.5
+PID-1235,Marigold,Flower,Cocopeat Mix,7,2,52,17,35,Aphids,Easy,3.95,Winter,95.4
+PID-1236,Hibiscus,Flower,Potting Mix,6,1,46,19,40,Caterpillars,Easy,2.04,Monsoon,90.0
+PID-1237,Marigold,Flower,Cocopeat Mix,5,4,96,17,30,None,Medium,3.69,Monsoon,98.4
+PID-1238,Rose,Flower,Potting Mix,7,1,106,17,32,Aphids,Easy,3.19,All Year,97.4
+PID-1239,Lettuce,Fruit,Cocopeat Mix,7,2,93,16,36,Aphids,Easy,3.41,Winter,89.2
+PID-1240,Mint,Herb,Potting Mix,3,2,104,20,36,Mealybugs,Hard,0.86,Monsoon,87.8
+PID-1241,Tomato,Vegetable,Cocopeat Mix,4,4,100,19,35,Whiteflies,Easy,4.28,Winter,96.2
+PID-1242,Jasmine,Flower,Potting Mix,6,1,92,17,38,Spider Mites,Medium,1.81,Winter,88.2
+PID-1243,Lettuce,Fruit,Potting Mix,9,3,50,15,38,Mealybugs,Easy,1.64,Summer,95.0
+PID-1244,Beans,Vegetable,Cocopeat Mix,7,4,115,15,30,None,Medium,2.99,All Year,93.5
+PID-1245,Tomato,Vegetable,Cocopeat Mix,4,3,79,19,35,Caterpillars,Hard,4.17,Monsoon,96.4
+PID-1246,Lemon,Fruit,Potting Mix,8,3,101,20,31,Whiteflies,Hard,1.35,All Year,93.5
+PID-1247,Radish,Vegetable,Sandy Loam,4,1,56,20,40,Caterpillars,Easy,0.57,Summer,97.4
+PID-1248,Curry Leaf,Herb,Potting Mix,4,1,89,17,39,Spider Mites,Hard,0.74,Monsoon,99.5
+PID-1249,Rose,Flower,Sandy Loam,7,1,107,19,35,Caterpillars,Hard,1.69,Monsoon,87.9
+PID-1250,Cucumber,Vegetable,Potting Mix,7,1,49,15,35,None,Easy,2.87,Monsoon,90.4
+PID-1251,Rose,Flower,Red Soil,5,3,102,15,36,None,Hard,3.55,Winter,94.9
+PID-1252,Lemon,Fruit,Potting Mix,7,4,69,15,32,Mealybugs,Easy,3.44,Monsoon,86.1
+PID-1253,Chilli,Vegetable,Sandy Loam,7,3,83,20,40,Mealybugs,Easy,4.71,Winter,96.4
+PID-1254,Eggplant,Vegetable,Potting Mix,6,1,104,15,33,Spider Mites,Hard,4.64,Summer,94.6
+PID-1255,Chilli,Vegetable,Potting Mix,6,2,76,19,32,Spider Mites,Hard,1.27,All Year,97.9
+PID-1256,Spinach,Fruit,Cocopeat Mix,7,3,118,19,36,Whiteflies,Hard,2.73,Winter,97.6
+PID-1257,Mint,Herb,Red Soil,2,4,42,20,32,Spider Mites,Medium,2.23,Winter,85.8
+PID-1258,Basil,Herb,Cocopeat Mix,5,3,96,15,40,Spider Mites,Hard,4.63,Winter,99.4
+PID-1259,Radish,Vegetable,Cocopeat Mix,5,3,82,16,40,Spider Mites,Easy,0.53,All Year,87.2
+PID-1260,Curry Leaf,Herb,Sandy Loam,2,1,117,20,39,Caterpillars,Medium,2.75,Monsoon,98.0
+PID-1261,Aloe Vera,Herb,Potting Mix,5,1,33,17,35,Spider Mites,Hard,0.61,Summer,95.6
+PID-1262,Spinach,Fruit,Sandy Loam,8,2,117,17,34,Caterpillars,Hard,3.69,All Year,96.2
+PID-1263,Basil,Herb,Potting Mix,4,2,46,19,37,Mealybugs,Medium,3.59,Monsoon,88.5
+PID-1264,Coriander,Herb,Cocopeat Mix,5,4,87,18,31,None,Medium,1.46,Summer,89.3
+PID-1265,Marigold,Flower,Cocopeat Mix,5,2,97,15,31,Spider Mites,Easy,2.14,Monsoon,89.6
+PID-1266,Strawberry,Fruit,Potting Mix,8,3,76,17,35,Spider Mites,Easy,3.73,Winter,99.4
+PID-1267,Aloe Vera,Herb,Sandy Loam,2,4,89,17,36,Caterpillars,Easy,1.98,All Year,95.8
+PID-1268,Radish,Vegetable,Potting Mix,6,1,97,19,34,Aphids,Easy,2.26,Monsoon,87.6
+PID-1269,Basil,Herb,Red Soil,2,1,60,16,31,Spider Mites,Medium,4.36,Summer,87.8
+PID-1270,Lemon,Fruit,Cocopeat Mix,9,2,90,20,34,None,Easy,2.37,All Year,89.1
+PID-1271,Marigold,Flower,Cocopeat Mix,7,1,50,17,37,Spider Mites,Easy,4.49,Monsoon,93.2
+PID-1272,Marigold,Flower,Red Soil,5,2,95,19,31,None,Easy,3.36,Summer,89.8
+PID-1273,Mint,Herb,Red Soil,5,2,34,19,33,None,Easy,4.6,Winter,90.7
+PID-1274,Jasmine,Flower,Cocopeat Mix,7,2,117,19,40,Aphids,Hard,3.47,Monsoon,88.6
+PID-1275,Lettuce,Fruit,Cocopeat Mix,8,1,45,19,32,None,Medium,2.31,Monsoon,88.7
+PID-1276,Lemon,Fruit,Cocopeat Mix,8,2,94,16,40,Caterpillars,Hard,1.96,Summer,91.7
+PID-1277,Tomato,Vegetable,Potting Mix,4,4,48,16,37,Caterpillars,Easy,4.23,All Year,86.2
+PID-1278,Cucumber,Vegetable,Red Soil,4,1,63,16,33,None,Easy,2.81,All Year,90.4
+PID-1279,Mint,Herb,Red Soil,3,1,59,16,39,Caterpillars,Medium,2.84,Winter,98.1
+PID-1280,Hibiscus,Flower,Potting Mix,7,2,114,16,40,None,Easy,3.71,Winter,89.0
+PID-1281,Marigold,Flower,Sandy Loam,6,2,52,15,35,Mealybugs,Hard,4.0,All Year,92.0
+PID-1282,Cucumber,Vegetable,Potting Mix,5,3,87,20,36,Mealybugs,Easy,4.99,Monsoon,98.5
+PID-1283,Coriander,Herb,Potting Mix,4,3,67,16,34,Spider Mites,Easy,4.9,All Year,99.2
+PID-1284,Mint,Herb,Red Soil,3,4,65,16,36,Whiteflies,Medium,1.16,Summer,98.3
+PID-1285,Beans,Vegetable,Cocopeat Mix,7,3,45,18,33,Mealybugs,Easy,3.2,All Year,91.8
+PID-1286,Chilli,Vegetable,Cocopeat Mix,5,2,119,16,40,Whiteflies,Hard,0.8,Monsoon,91.0
+PID-1287,Basil,Herb,Sandy Loam,5,2,116,18,31,Mealybugs,Medium,4.44,Monsoon,94.4
+PID-1288,Radish,Vegetable,Red Soil,4,1,81,16,39,Mealybugs,Easy,3.59,Summer,92.5
+PID-1289,Jasmine,Flower,Sandy Loam,7,3,56,18,38,Aphids,Easy,2.48,Summer,85.0
+PID-1290,Marigold,Flower,Sandy Loam,7,4,119,18,34,None,Hard,3.82,Winter,98.2
+PID-1291,Lettuce,Fruit,Red Soil,6,4,67,20,39,Aphids,Easy,3.26,Summer,88.9
+PID-1292,Mint,Herb,Cocopeat Mix,4,1,117,20,32,Caterpillars,Medium,2.65,All Year,98.8
+PID-1293,Lemon,Fruit,Cocopeat Mix,8,2,74,18,33,Aphids,Medium,1.36,All Year,96.3
+PID-1294,Aloe Vera,Herb,Cocopeat Mix,2,2,68,20,32,Spider Mites,Hard,2.42,Winter,94.5
+PID-1295,Lemon,Fruit,Potting Mix,9,3,34,20,36,Mealybugs,Easy,1.2,All Year,89.2
+PID-1296,Eggplant,Vegetable,Red Soil,7,4,82,16,39,Aphids,Easy,1.59,All Year,98.3
+PID-1297,Marigold,Flower,Potting Mix,6,3,102,18,33,Whiteflies,Medium,3.2,Monsoon,90.0
+PID-1298,Strawberry,Fruit,Red Soil,8,4,73,16,32,Mealybugs,Easy,3.92,Summer,99.0
+PID-1299,Basil,Herb,Red Soil,5,4,105,17,38,Spider Mites,Medium,1.71,Summer,93.3
+PID-1300,Spinach,Fruit,Cocopeat Mix,7,1,40,15,37,Aphids,Medium,2.39,Monsoon,91.8
+PID-1301,Coriander,Herb,Potting Mix,5,1,81,19,38,Spider Mites,Easy,4.08,Summer,96.5
+PID-1302,Marigold,Flower,Potting Mix,5,2,103,16,39,None,Medium,3.89,Winter,91.4
+PID-1303,Tomato,Vegetable,Red Soil,5,4,74,16,31,None,Easy,1.96,All Year,96.3
+PID-1304,Marigold,Flower,Red Soil,5,4,88,18,31,Caterpillars,Medium,4.81,Winter,93.5
+PID-1305,Coriander,Herb,Sandy Loam,4,2,88,18,33,Caterpillars,Easy,4.22,Monsoon,86.7
+PID-1306,Capsicum,Vegetable,Red Soil,6,1,31,19,38,Aphids,Hard,1.14,Monsoon,95.4
+PID-1307,Basil,Herb,Red Soil,4,3,34,17,39,Aphids,Easy,4.03,All Year,88.2
+PID-1308,Eggplant,Vegetable,Red Soil,8,3,83,18,31,Whiteflies,Easy,1.7,Monsoon,87.1
+PID-1309,Jasmine,Flower,Red Soil,7,1,110,15,38,Spider Mites,Easy,2.14,Winter,87.6
+PID-1310,Lemon,Fruit,Sandy Loam,6,2,81,20,40,Mealybugs,Medium,4.26,Summer,85.1
+PID-1311,Beans,Vegetable,Potting Mix,5,1,64,20,34,Caterpillars,Easy,3.12,All Year,89.9
+PID-1312,Spinach,Fruit,Red Soil,9,1,30,15,30,Whiteflies,Easy,2.59,Winter,97.8
+PID-1313,Aloe Vera,Herb,Red Soil,4,4,101,18,36,None,Hard,2.18,Summer,98.5
+PID-1314,Radish,Vegetable,Potting Mix,5,1,55,16,40,Spider Mites,Hard,4.28,Winter,99.5
+PID-1315,Strawberry,Fruit,Cocopeat Mix,6,3,90,16,40,None,Hard,2.46,All Year,85.2
+PID-1316,Cucumber,Vegetable,Potting Mix,7,4,53,15,40,Caterpillars,Easy,0.94,Winter,88.5
+PID-1317,Mint,Herb,Cocopeat Mix,2,4,78,15,32,None,Medium,1.59,All Year,86.1
+PID-1318,Cucumber,Vegetable,Red Soil,6,4,80,20,38,Caterpillars,Easy,1.58,Winter,99.0
+PID-1319,Curry Leaf,Herb,Sandy Loam,5,4,39,18,33,Spider Mites,Easy,3.02,Summer,85.8
+PID-1320,Hibiscus,Flower,Potting Mix,5,4,70,16,34,Mealybugs,Easy,2.51,Summer,85.7
+PID-1321,Tomato,Vegetable,Sandy Loam,4,1,53,18,30,None,Medium,3.08,Winter,99.5
+PID-1322,Beans,Vegetable,Cocopeat Mix,7,4,93,16,40,Whiteflies,Medium,4.34,Monsoon,99.0
+PID-1323,Marigold,Flower,Potting Mix,7,3,100,15,35,None,Hard,3.1,Monsoon,96.1
+PID-1324,Capsicum,Vegetable,Potting Mix,7,4,41,15,31,Aphids,Hard,4.21,Summer,95.5
+PID-1325,Aloe Vera,Herb,Potting Mix,3,4,37,19,36,Aphids,Easy,4.99,Winter,93.0
+PID-1326,Strawberry,Fruit,Cocopeat Mix,7,2,36,19,35,Spider Mites,Hard,3.78,Summer,94.6
+PID-1327,Mint,Herb,Red Soil,2,3,94,17,30,Whiteflies,Hard,4.05,All Year,96.1
+PID-1328,Lemon,Fruit,Potting Mix,8,4,62,20,40,None,Hard,2.08,Summer,89.2
+PID-1329,Basil,Herb,Sandy Loam,3,2,61,15,30,Whiteflies,Hard,2.02,All Year,92.8
+PID-1330,Curry Leaf,Herb,Potting Mix,5,2,31,17,40,Aphids,Easy,1.33,Summer,96.8
+PID-1331,Spinach,Fruit,Cocopeat Mix,6,1,111,20,37,Spider Mites,Hard,4.82,Summer,97.6
+PID-1332,Rose,Flower,Cocopeat Mix,5,1,59,20,35,Aphids,Hard,0.88,Monsoon,91.9
+PID-1333,Lettuce,Fruit,Cocopeat Mix,8,3,72,18,35,Caterpillars,Easy,3.44,Summer,90.8
+PID-1334,Lettuce,Fruit,Sandy Loam,6,1,83,16,30,Spider Mites,Easy,3.04,Winter,96.5
+PID-1335,Cucumber,Vegetable,Sandy Loam,4,4,98,19,40,Aphids,Easy,1.72,Monsoon,91.4
+PID-1336,Cucumber,Vegetable,Red Soil,5,3,115,19,31,None,Hard,3.29,All Year,85.9
+PID-1337,Aloe Vera,Herb,Cocopeat Mix,3,3,90,20,34,None,Hard,3.05,Monsoon,89.0
+PID-1338,Rose,Flower,Sandy Loam,7,3,96,20,37,Mealybugs,Medium,3.0,Winter,99.8
+PID-1339,Aloe Vera,Herb,Red Soil,2,3,105,18,40,Spider Mites,Easy,3.5,All Year,87.1
+PID-1340,Hibiscus,Flower,Cocopeat Mix,6,4,75,15,37,None,Medium,0.61,Summer,99.0
+PID-1341,Marigold,Flower,Sandy Loam,5,2,65,17,36,None,Hard,2.99,All Year,87.8
+PID-1342,Radish,Vegetable,Potting Mix,6,1,39,20,36,Caterpillars,Medium,3.6,All Year,90.9
+PID-1343,Chilli,Vegetable,Red Soil,7,3,114,17,36,Whiteflies,Hard,3.33,Winter,85.2
+PID-1344,Tomato,Vegetable,Sandy Loam,8,1,103,15,35,Caterpillars,Hard,0.57,Summer,98.1
+PID-1345,Lemon,Fruit,Cocopeat Mix,8,2,41,15,37,Mealybugs,Medium,1.09,Monsoon,90.3
+PID-1346,Lettuce,Fruit,Sandy Loam,7,1,97,20,38,Caterpillars,Medium,2.72,Summer,97.9
+PID-1347,Radish,Vegetable,Sandy Loam,8,3,40,19,35,Spider Mites,Easy,2.38,Summer,85.5
+PID-1348,Capsicum,Vegetable,Cocopeat Mix,7,3,117,15,30,Mealybugs,Medium,2.39,Summer,92.0
+PID-1349,Chilli,Vegetable,Potting Mix,8,4,77,18,34,Whiteflies,Medium,3.69,Summer,85.5
+PID-1350,Cucumber,Vegetable,Potting Mix,7,1,37,16,33,Aphids,Medium,0.94,Summer,89.5
+PID-1351,Lemon,Fruit,Red Soil,9,3,99,20,33,Aphids,Medium,2.44,All Year,90.5
+PID-1352,Marigold,Flower,Cocopeat Mix,5,3,74,19,36,Mealybugs,Medium,1.04,Summer,89.8
+PID-1353,Basil,Herb,Potting Mix,2,4,47,18,35,Caterpillars,Medium,3.45,Summer,88.6
+PID-1354,Jasmine,Flower,Red Soil,5,3,67,15,35,Mealybugs,Hard,4.23,Monsoon,99.6
+PID-1355,Jasmine,Flower,Potting Mix,7,4,39,19,32,None,Easy,3.53,Winter,86.3
+PID-1356,Chilli,Vegetable,Red Soil,5,4,74,18,40,Whiteflies,Hard,4.93,Summer,98.4
+PID-1357,Mint,Herb,Red Soil,2,3,33,15,30,None,Hard,4.43,Summer,98.3
+PID-1358,Capsicum,Vegetable,Red Soil,7,1,33,16,37,Aphids,Easy,3.96,All Year,98.2
+PID-1359,Eggplant,Vegetable,Red Soil,8,4,120,15,35,None,Medium,2.21,Winter,96.2
+PID-1360,Eggplant,Vegetable,Cocopeat Mix,4,2,97,17,30,Whiteflies,Medium,1.34,Winter,94.3
+PID-1361,Cucumber,Vegetable,Potting Mix,8,4,115,16,39,Mealybugs,Hard,3.8,Summer,91.0
+PID-1362,Curry Leaf,Herb,Potting Mix,5,4,115,17,34,Caterpillars,Medium,4.41,All Year,85.7
+PID-1363,Beans,Vegetable,Potting Mix,5,2,73,17,33,None,Hard,3.59,Monsoon,99.6
+PID-1364,Marigold,Flower,Potting Mix,5,4,87,18,38,Mealybugs,Easy,3.16,Winter,99.4
+PID-1365,Mint,Herb,Red Soil,3,3,40,16,38,Caterpillars,Hard,1.36,All Year,93.1
+PID-1366,Jasmine,Flower,Potting Mix,6,3,108,16,40,Spider Mites,Medium,2.65,Summer,93.1
+PID-1367,Strawberry,Fruit,Cocopeat Mix,9,3,106,19,38,None,Medium,3.4,Summer,98.6
+PID-1368,Beans,Vegetable,Cocopeat Mix,8,3,93,17,38,Aphids,Hard,1.84,Winter,92.2
+PID-1369,Marigold,Flower,Red Soil,6,4,102,18,32,Whiteflies,Easy,3.07,All Year,94.4
+PID-1370,Capsicum,Vegetable,Potting Mix,6,1,78,18,32,Whiteflies,Medium,2.4,Winter,90.5
+PID-1371,Coriander,Herb,Sandy Loam,5,3,54,19,31,Aphids,Hard,4.92,Winter,89.3
+PID-1372,Mint,Herb,Sandy Loam,4,2,49,18,35,Mealybugs,Medium,1.37,All Year,96.0
+PID-1373,Spinach,Fruit,Sandy Loam,7,2,94,18,31,None,Easy,3.06,All Year,96.2
+PID-1374,Cucumber,Vegetable,Potting Mix,5,1,76,15,32,Whiteflies,Medium,1.28,Summer,93.3
+PID-1375,Chilli,Vegetable,Sandy Loam,6,3,99,16,36,Spider Mites,Easy,0.94,All Year,97.3
+PID-1376,Lemon,Fruit,Cocopeat Mix,9,4,32,18,37,Caterpillars,Easy,0.77,All Year,95.4
+PID-1377,Basil,Herb,Sandy Loam,2,4,106,16,35,Aphids,Hard,4.33,Monsoon,85.6
+PID-1378,Strawberry,Fruit,Sandy Loam,9,1,32,15,33,Spider Mites,Easy,2.38,Monsoon,88.1
+PID-1379,Capsicum,Vegetable,Sandy Loam,5,3,76,16,30,Mealybugs,Medium,3.7,Monsoon,89.4
+PID-1380,Lettuce,Fruit,Potting Mix,7,3,114,19,30,Caterpillars,Medium,1.94,Summer,92.3
+PID-1381,Eggplant,Vegetable,Red Soil,5,4,77,15,35,None,Easy,1.54,Monsoon,96.6
+PID-1382,Eggplant,Vegetable,Red Soil,4,3,69,20,40,Aphids,Medium,2.23,Monsoon,91.5
+PID-1383,Aloe Vera,Herb,Cocopeat Mix,3,3,36,15,33,Aphids,Hard,1.42,Monsoon,92.7
+PID-1384,Aloe Vera,Herb,Sandy Loam,4,1,81,19,36,Whiteflies,Medium,2.5,Winter,99.8
+PID-1385,Marigold,Flower,Sandy Loam,7,3,37,15,37,None,Hard,2.72,Monsoon,94.8
+PID-1386,Capsicum,Vegetable,Potting Mix,4,2,107,20,35,Caterpillars,Medium,1.85,Summer,97.2
+PID-1387,Rose,Flower,Sandy Loam,7,4,30,16,32,Caterpillars,Easy,3.92,Summer,89.3
+PID-1388,Tomato,Vegetable,Potting Mix,4,4,98,19,39,Mealybugs,Easy,4.39,Monsoon,87.6
+PID-1389,Mint,Herb,Potting Mix,2,4,87,16,36,Aphids,Easy,3.27,Summer,85.4
+PID-1390,Tomato,Vegetable,Potting Mix,5,4,52,16,34,Mealybugs,Medium,0.9,Summer,86.4
+PID-1391,Capsicum,Vegetable,Red Soil,7,1,92,20,31,None,Hard,1.27,All Year,92.6
+PID-1392,Aloe Vera,Herb,Sandy Loam,2,4,102,18,40,Whiteflies,Hard,4.77,Summer,94.9
+PID-1393,Radish,Vegetable,Red Soil,8,1,80,17,35,None,Easy,1.64,Summer,89.8
+PID-1394,Lemon,Fruit,Red Soil,8,3,57,20,38,Caterpillars,Hard,2.92,Summer,95.1
+PID-1395,Beans,Vegetable,Potting Mix,5,3,65,17,38,None,Easy,2.57,Monsoon,97.4
+PID-1396,Radish,Vegetable,Cocopeat Mix,7,1,120,17,30,Whiteflies,Medium,4.96,Summer,96.7
+PID-1397,Hibiscus,Flower,Red Soil,5,2,73,20,34,Spider Mites,Easy,4.98,Summer,93.7
+PID-1398,Coriander,Herb,Red Soil,2,1,71,16,31,Whiteflies,Easy,4.72,Monsoon,93.3
+PID-1399,Cucumber,Vegetable,Potting Mix,8,4,91,15,33,Spider Mites,Hard,2.12,Monsoon,89.3
+PID-1400,Lettuce,Fruit,Potting Mix,6,1,67,16,33,Caterpillars,Easy,1.37,Winter,87.1
+PID-1401,Mint,Herb,Potting Mix,2,2,73,19,40,Whiteflies,Easy,1.03,Summer,90.3
+PID-1402,Radish,Vegetable,Cocopeat Mix,8,4,115,17,37,Spider Mites,Easy,2.66,All Year,96.5
+PID-1403,Jasmine,Flower,Cocopeat Mix,7,3,65,17,32,Whiteflies,Medium,0.52,All Year,94.3
+PID-1404,Jasmine,Flower,Cocopeat Mix,6,3,85,20,32,Aphids,Medium,2.66,Summer,93.2
+PID-1405,Lettuce,Fruit,Potting Mix,6,1,62,15,34,Aphids,Hard,2.26,Summer,99.6
+PID-1406,Radish,Vegetable,Red Soil,8,1,43,20,30,Caterpillars,Hard,4.36,Winter,88.3
+PID-1407,Hibiscus,Flower,Sandy Loam,6,1,110,17,37,None,Easy,3.27,All Year,91.7
+PID-1408,Tomato,Vegetable,Cocopeat Mix,6,4,73,15,33,None,Easy,1.5,Summer,94.0
+PID-1409,Lettuce,Fruit,Sandy Loam,8,1,64,19,36,Mealybugs,Medium,1.4,Winter,88.9
+PID-1410,Jasmine,Flower,Red Soil,7,3,102,18,30,Aphids,Easy,1.86,Winter,99.0
+PID-1411,Lettuce,Fruit,Red Soil,6,2,54,17,34,Whiteflies,Hard,3.53,Summer,92.5
+PID-1412,Cucumber,Vegetable,Potting Mix,8,4,73,18,39,None,Easy,0.87,Winter,88.2
+PID-1413,Basil,Herb,Sandy Loam,4,3,99,17,37,Caterpillars,Hard,4.85,Monsoon,93.4
+PID-1414,Eggplant,Vegetable,Cocopeat Mix,4,2,60,15,32,Spider Mites,Hard,3.41,Summer,97.5
+PID-1415,Curry Leaf,Herb,Cocopeat Mix,5,4,45,18,34,Caterpillars,Medium,3.11,All Year,90.0
+PID-1416,Jasmine,Flower,Cocopeat Mix,6,1,101,17,40,Spider Mites,Hard,2.53,Monsoon,99.3
+PID-1417,Lettuce,Fruit,Cocopeat Mix,7,4,108,15,35,Caterpillars,Medium,3.86,Summer,95.9
+PID-1418,Chilli,Vegetable,Cocopeat Mix,7,4,54,18,36,Whiteflies,Hard,4.34,Summer,95.8
+PID-1419,Spinach,Fruit,Sandy Loam,6,4,39,15,38,Aphids,Medium,0.66,Winter,94.4
+PID-1420,Coriander,Herb,Potting Mix,2,4,85,17,39,Spider Mites,Medium,4.84,Monsoon,89.1
+PID-1421,Capsicum,Vegetable,Cocopeat Mix,5,1,46,18,40,None,Hard,1.87,Summer,92.7
+PID-1422,Eggplant,Vegetable,Potting Mix,4,4,104,19,39,Aphids,Hard,2.43,All Year,97.8
+PID-1423,Eggplant,Vegetable,Sandy Loam,5,1,92,15,34,Spider Mites,Hard,0.89,All Year,86.0
+PID-1424,Capsicum,Vegetable,Cocopeat Mix,4,4,59,20,38,Spider Mites,Medium,1.98,Winter,88.4
+PID-1425,Mint,Herb,Sandy Loam,2,2,38,19,33,None,Medium,2.92,Summer,88.4
+PID-1426,Basil,Herb,Sandy Loam,2,3,66,16,40,Mealybugs,Medium,4.36,Summer,99.2
+PID-1427,Marigold,Flower,Cocopeat Mix,5,3,64,19,36,Aphids,Easy,4.08,Summer,88.8
+PID-1428,Jasmine,Flower,Cocopeat Mix,7,4,70,16,33,Spider Mites,Easy,0.78,Summer,95.5
+PID-1429,Lettuce,Fruit,Potting Mix,6,1,85,17,35,Aphids,Medium,3.69,Summer,95.1
+PID-1430,Chilli,Vegetable,Sandy Loam,7,2,84,19,39,Mealybugs,Hard,1.21,All Year,95.6
+PID-1431,Lemon,Fruit,Potting Mix,9,3,55,19,39,Mealybugs,Hard,1.33,All Year,96.9
+PID-1432,Eggplant,Vegetable,Sandy Loam,4,1,38,15,38,Whiteflies,Hard,1.98,Winter,99.8
+PID-1433,Basil,Herb,Cocopeat Mix,3,4,96,15,35,Caterpillars,Medium,2.88,Monsoon,85.3
+PID-1434,Chilli,Vegetable,Sandy Loam,4,4,100,16,38,Caterpillars,Medium,2.85,All Year,98.5
+PID-1435,Strawberry,Fruit,Sandy Loam,6,1,91,16,36,None,Medium,0.86,Summer,87.6
+PID-1436,Marigold,Flower,Potting Mix,5,4,87,18,39,Spider Mites,Medium,4.59,Winter,90.5
+PID-1437,Curry Leaf,Herb,Red Soil,4,3,42,19,39,None,Medium,1.78,Winter,95.3
+PID-1438,Beans,Vegetable,Red Soil,6,1,73,15,34,Spider Mites,Medium,4.44,Winter,98.6
+PID-1439,Chilli,Vegetable,Cocopeat Mix,4,2,44,16,32,Mealybugs,Easy,3.78,Summer,87.3
+PID-1440,Lettuce,Fruit,Sandy Loam,7,1,47,18,37,Mealybugs,Hard,2.0,Monsoon,91.8
+PID-1441,Mint,Herb,Potting Mix,5,1,89,20,31,Whiteflies,Medium,3.59,All Year,95.6
+PID-1442,Rose,Flower,Potting Mix,6,3,50,19,32,Whiteflies,Hard,2.09,Winter,94.8
+PID-1443,Jasmine,Flower,Red Soil,5,1,59,15,30,Spider Mites,Hard,0.52,Winter,97.8
+PID-1444,Curry Leaf,Herb,Sandy Loam,4,4,82,18,36,Whiteflies,Hard,3.71,All Year,87.1
+PID-1445,Chilli,Vegetable,Red Soil,7,4,35,17,37,None,Easy,4.55,Summer,98.6
+PID-1446,Mint,Herb,Cocopeat Mix,2,1,80,19,39,Spider Mites,Hard,3.24,All Year,96.9
+PID-1447,Eggplant,Vegetable,Red Soil,7,2,69,16,37,Caterpillars,Hard,0.85,Winter,86.5
+PID-1448,Marigold,Flower,Potting Mix,7,4,93,20,35,None,Hard,3.55,Monsoon,99.6
+PID-1449,Strawberry,Fruit,Potting Mix,9,2,99,15,39,Spider Mites,Easy,3.87,Summer,96.4
+PID-1450,Curry Leaf,Herb,Potting Mix,2,1,94,19,32,Spider Mites,Hard,4.55,All Year,97.3
+PID-1451,Cucumber,Vegetable,Sandy Loam,8,3,97,20,40,Aphids,Hard,3.24,Summer,98.3
+PID-1452,Basil,Herb,Potting Mix,3,4,40,19,39,Mealybugs,Easy,3.75,Winter,95.2
+PID-1453,Capsicum,Vegetable,Sandy Loam,6,4,73,17,34,Spider Mites,Medium,3.88,Winter,87.5
+PID-1454,Radish,Vegetable,Potting Mix,4,1,70,20,38,Mealybugs,Hard,1.95,Winter,90.5
+PID-1455,Chilli,Vegetable,Red Soil,6,3,102,19,36,Whiteflies,Hard,3.87,All Year,89.4
+PID-1456,Spinach,Fruit,Red Soil,8,3,38,17,37,Aphids,Easy,2.61,Monsoon,93.8
+PID-1457,Chilli,Vegetable,Potting Mix,7,4,104,19,31,None,Easy,2.2,Winter,96.7
+PID-1458,Lettuce,Fruit,Red Soil,9,2,77,18,40,Caterpillars,Hard,3.31,All Year,91.0
+PID-1459,Spinach,Fruit,Sandy Loam,7,4,108,20,30,Mealybugs,Easy,3.89,Winter,89.4
+PID-1460,Beans,Vegetable,Red Soil,5,4,80,15,36,Whiteflies,Easy,4.47,Winter,92.5
+PID-1461,Tomato,Vegetable,Cocopeat Mix,4,4,55,19,38,None,Hard,0.68,All Year,88.7
+PID-1462,Coriander,Herb,Sandy Loam,3,2,68,18,31,Aphids,Medium,1.85,Winter,92.5
+PID-1463,Beans,Vegetable,Red Soil,7,4,114,17,34,Aphids,Hard,3.05,Monsoon,95.1
+PID-1464,Jasmine,Flower,Cocopeat Mix,5,4,34,17,32,None,Hard,0.63,Winter,97.2
+PID-1465,Radish,Vegetable,Sandy Loam,8,4,51,18,37,Caterpillars,Easy,1.49,Winter,96.5
+PID-1466,Hibiscus,Flower,Sandy Loam,6,4,50,15,38,Caterpillars,Medium,4.03,Monsoon,96.5
+PID-1467,Strawberry,Fruit,Sandy Loam,6,2,40,20,35,Mealybugs,Easy,4.13,All Year,87.6
+PID-1468,Radish,Vegetable,Red Soil,4,3,35,17,40,Mealybugs,Medium,1.43,All Year,91.1
+PID-1469,Jasmine,Flower,Red Soil,5,2,99,18,39,Spider Mites,Medium,1.19,Monsoon,89.8
+PID-1470,Eggplant,Vegetable,Potting Mix,4,1,96,19,35,Aphids,Hard,3.86,Summer,90.2
+PID-1471,Coriander,Herb,Sandy Loam,3,3,41,15,38,Whiteflies,Medium,1.55,Winter,98.3
+PID-1472,Lemon,Fruit,Red Soil,8,1,47,15,36,Aphids,Medium,2.3,Winter,92.8
+PID-1473,Marigold,Flower,Sandy Loam,5,4,96,19,32,Caterpillars,Easy,4.64,All Year,88.6
+PID-1474,Mint,Herb,Red Soil,2,2,36,18,35,None,Medium,2.49,Winter,90.4
+PID-1475,Chilli,Vegetable,Potting Mix,7,1,44,15,35,Spider Mites,Medium,1.72,Summer,95.5
+PID-1476,Eggplant,Vegetable,Potting Mix,6,4,101,16,32,Aphids,Easy,3.79,Monsoon,92.0
+PID-1477,Radish,Vegetable,Potting Mix,6,1,31,15,30,Whiteflies,Easy,2.47,Monsoon,97.8
+PID-1478,Chilli,Vegetable,Sandy Loam,8,2,113,17,32,None,Hard,0.61,Monsoon,99.9
+PID-1479,Cucumber,Vegetable,Red Soil,5,3,114,17,33,Whiteflies,Easy,4.38,All Year,87.0
+PID-1480,Spinach,Fruit,Red Soil,9,2,80,18,30,None,Easy,3.99,Winter,85.7
+PID-1481,Chilli,Vegetable,Sandy Loam,5,3,70,16,39,Aphids,Hard,4.32,Monsoon,91.9
+PID-1482,Hibiscus,Flower,Sandy Loam,6,1,118,17,35,None,Easy,0.6,Summer,92.3
+PID-1483,Coriander,Herb,Potting Mix,4,1,56,19,31,Aphids,Medium,2.44,Summer,93.2
+PID-1484,Radish,Vegetable,Cocopeat Mix,8,2,119,18,36,Mealybugs,Easy,2.36,Winter,89.9
+PID-1485,Tomato,Vegetable,Sandy Loam,8,4,35,17,36,Caterpillars,Hard,2.66,All Year,97.4
+PID-1486,Radish,Vegetable,Potting Mix,6,2,70,20,36,Aphids,Hard,3.77,All Year,85.8
+PID-1487,Hibiscus,Flower,Potting Mix,7,3,60,20,40,Spider Mites,Easy,2.7,All Year,97.6
+PID-1488,Jasmine,Flower,Potting Mix,7,2,106,16,40,Caterpillars,Easy,4.38,Winter,98.2
+PID-1489,Capsicum,Vegetable,Cocopeat Mix,6,2,91,15,37,None,Hard,2.04,Monsoon,91.6
+PID-1490,Chilli,Vegetable,Potting Mix,6,4,102,17,32,Mealybugs,Medium,0.54,Monsoon,94.9
+PID-1491,Basil,Herb,Sandy Loam,4,2,47,16,38,Aphids,Medium,2.99,Summer,86.8
+PID-1492,Radish,Vegetable,Red Soil,5,3,56,20,31,Spider Mites,Easy,4.82,Summer,96.9
+PID-1493,Jasmine,Flower,Red Soil,5,4,35,19,40,Mealybugs,Easy,1.99,Monsoon,92.2
+PID-1494,Curry Leaf,Herb,Sandy Loam,3,1,40,17,34,Whiteflies,Easy,1.88,Winter,94.4
+PID-1495,Rose,Flower,Potting Mix,6,4,79,19,34,Mealybugs,Hard,1.23,All Year,87.1
+PID-1496,Lemon,Fruit,Cocopeat Mix,9,3,66,20,36,None,Medium,4.63,All Year,88.8
+PID-1497,Aloe Vera,Herb,Potting Mix,2,3,88,20,34,Aphids,Hard,2.41,Summer,98.3
+PID-1498,Beans,Vegetable,Cocopeat Mix,4,3,118,19,39,Caterpillars,Easy,4.3,Winter,96.3
+PID-1499,Radish,Vegetable,Cocopeat Mix,5,3,30,19,36,Whiteflies,Medium,1.14,Summer,95.2
